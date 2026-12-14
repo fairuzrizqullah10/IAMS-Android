@@ -1,0 +1,2 @@
+# IAMS Android — prototipe uji
+Gunakan repository PRIVATE yang disetujui perusahaan. Upload semua isi termasuk folder .github dan app. Actions > Build IAMS APK > Run workflow (atau otomatis saat push main). Unduh artifact IAMS-APK, ekstrak IAMS.apk. Debug APK hanya untuk pengujian, bukan distribusi produksi. Build belum diuji. Login, lokasi, kamera, file dan PDF perlu diuji; tautan eksternal dapat membuka browser. Untuk produksi gunakan signing key tetap dan distribusi resmi. Jangan unggah kredensial atau data pelanggan.
